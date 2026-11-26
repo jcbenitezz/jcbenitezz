@@ -46,7 +46,7 @@ I'm a **Multiplatform Application Development (DAM)** student based in Murcia, S
 
 
 * **Availability:** available from March 2027
-* **Languages:** Spanish (native), English (B1), German (A1 in progress)
+* **Languages:** Spanish (native), English (B2), German (A1 in progress)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/juancarlosbenitezortega/?locale=en-US))
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jcbenitezortega@gmail.com)
